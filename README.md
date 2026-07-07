@@ -58,7 +58,7 @@ pollution-awareness-website/
 
 ## 🚀 Live Demo
 
-*Coming soon — to be deployed on GitHub Pages*
+https://muhammadbilalkhalidmbk.github.io/pollution-awareness-website/
 
 ---
 
